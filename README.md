@@ -1,5 +1,3 @@
-title: Shusaku Maeda
-permalink: /
 ---
 
 <div align="right">
