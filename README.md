@@ -8,7 +8,7 @@ permalink: /
 
 # Shusaku Maeda
 
-> **Researcher at NTT inc**  
+> **Researcher at NTT inc.**  
 > Biomechanics, Numerical Simulation, and Machine Learning
 >
 > [Email](mailto:shusaku.maeda@ntt.com) /
